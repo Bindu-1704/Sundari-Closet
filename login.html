@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to right, #c2185b, #f48fb1);
+}
+
+/* LOGIN BOX */
+.login-box{
+    background:white;
+    padding:40px;
+    width:350px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.login-box h2{
+    color:#c2185b;
+    margin-bottom:20px;
+}
+
+/* INPUT */
+.input-group{
+    margin-bottom:15px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ddd;
+    outline:none;
+    transition:0.3s;
+}
+
+input:focus{
+    border-color:#c2185b;
+    box-shadow:0 0 5px rgba(194,24,91,0.3);
+}
+
+/* BUTTON */
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#c2185b;
+    color:white;
+    border-radius:25px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#a3154b;
+}
+
+/* LINKS */
+.links{
+    margin-top:15px;
+    font-size:14px;
+}
+
+.links a{
+    text-decoration:none;
+    color:#c2185b;
+}
+
+.links a:hover{
+    text-decoration:underline;
+}
+
+/* LOGO TOP */
+.logo{
+    margin-bottom:15px;
+}
+
+.logo img{
+    height:160px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+
+<div class="logo">
+<img src="assessts/logo.png" alt="logo">
+</div>
+
+<h2>Login 💖</h2>
+
+<div class="input-group">
+<input type="email" placeholder="Email">
+</div>
+
+<div class="input-group">
+<input type="password" placeholder="Password">
+</div>
+
+<button>Login</button>
+
+<div class="links">
+<p><a href="#">Forgot Password?</a></p>
+<p>Don't have an account? <a href="#">Sign Up</a></p>
+</div>
+
+</div>
+
+</body>
+</html>
